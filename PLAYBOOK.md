@@ -55,6 +55,6 @@ Hook line, 3–6 short paragraphs or bullet lines with the key facts, a question
 - Lesser-known UNESCO sites in Europe and Asia
 
 ## Posted so far
-2026-11-03 China visa · 11-04 China payments · 11-06 Asia-Pacific punctual airlines · 11-09 UK/Europe entry rules (ETA/EES/ETIAS) · 11-11 Acropolis & Athens · 11-13 Hezhong hot spring pools, Qingyuan · 11-23 Monarch butterfly sanctuaries, Mexico · 11-25 Christmas markets beyond the famous ones (Montreux, Tallinn, Valkenburg, Kaysersberg) · 11-27 Iceland ice caves · 11-30 Europe's most on-time airlines & airports 2025 (Cirium), real-photo version · 12-02 Christmas markets (real-photo repost) · 12-04 Iceland ice caves (real-photo repost) · 12-07 Monarch butterflies (real-photo repost)
+2026-11-03 China visa · 11-04 China payments · 11-06 Asia-Pacific punctual airlines · 11-09 UK/Europe entry rules (ETA/EES/ETIAS) · 11-11 Acropolis & Athens · 11-13 Hezhong hot spring pools, Qingyuan · 11-23 Monarch butterfly sanctuaries, Mexico · 11-25 Christmas markets beyond the famous ones (Montreux, Tallinn, Valkenburg, Kaysersberg) · 11-27 Iceland ice caves · 11-29 (all four posted at once on the owner's request) Europe's most on-time airlines & airports 2025 (Cirium), Christmas markets, Iceland ice caves, Monarch butterflies (real-photo versions)
 
 Note: the original illustrated posts (11-09 entry rules renders, 11-23 monarchs, 11-25 Christmas markets, 11-27 ice caves) were rejected by the owner; the owner deletes them in Instagram.
